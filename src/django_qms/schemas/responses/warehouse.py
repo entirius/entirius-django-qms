@@ -25,7 +25,7 @@ class WarehouseResponse(BaseModel):
         description="Last integration sync timestamp (null for manual warehouses)", examples=[None]
     )
     channel_idxs: list[str] = Field(
-        default_factory=list, description="Assigned channel idx codes", examples=[["default-europe", "b2b-pro"]]
+        default_factory=list, description="Assigned channel idx codes", examples=[["example-store", "b2b-pro"]]
     )
 
 
