@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.1.2 — 2026-11-29
+
+### Changed
+
+- The OpenAPI examples of channel identifiers read `example-store`, a neutral name.
+
 ## 4.1.1 — 2026-10-27
 
 - The admin `stock-by-sku/<sku>/` and `stock-by-sku/<sku>/edit/` routes accept a SKU with a slash (`ENT-1001/N`); they
